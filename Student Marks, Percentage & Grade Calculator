@@ -1,0 +1,67 @@
+#include<stdio.h>
+int main(){
+int b,e,m,total,choice, percent,gradechoice ;
+printf("enter your marks in bengali \n");
+scanf("%d",&b);
+printf("enter your marks in english\n");
+scanf("%d",&e);
+printf("enter your marks in mathametics\n");
+scanf("%d",&m);
+total=b+e+m;
+printf("your total marks is %d",total);
+printf(" \nDo you want your exam percentage : \n");
+printf("1-(yes)\n");
+printf("0-(no)\n");
+printf("--->");
+scanf("%d",&choice);
+if (choice==1){
+percent=(total*100)/300;
+printf("your overall percentage is %d%",percent);
+}
+else if( choice==0){
+printf(" Thank you😀");
+}
+else{ 
+printf("Invalid choice");
+return 0;}
+//percentage 
+printf("\ndo you want to know your grade\n");
+printf("1-(yes)\n");
+printf("0-(no)\n");
+scanf("%d",&gradechoice);
+
+if( gradechoice==1){
+if(percent<=24){
+printf("you are disqualified!!😭😭");
+}
+else if(percent<=34){
+printf("Your grade is C (try to improve😫😫)");
+}
+else if(percent<=44){
+printf("Your grade is B (satisfactory😮‍💨😮‍💨) ");
+}
+else if(percent<=59){
+printf("Your grade is B++ (Good👍👍)");
+}
+else if(percent<=79){
+printf("Your grade is A (Very good😊😊😊)");
+}
+else if(percent>=89){
+printf(" Your grade is A++ (Excellent 👌👌👌)");
+}
+else if(percent<= 100){
+printf(" Your grade is A++ (Outstanding 🏆🏆🏆🏆)");
+}
+else{
+printf("cannot define your grade");
+}
+}
+else if(gradechoice==0){
+printf("thank you");
+}
+else{
+printf("invalid choice");
+return 0;
+}
+return 0;
+}
