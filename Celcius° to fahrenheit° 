@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+float c,f;
+printf("enter celcius value\n");
+scanf("%f",&c);
+f=((9*c)/5)+32;
+printf("temperature in farenhite is : %f°",f);
+    return 0;
+}
